@@ -1,8 +1,8 @@
 # 👩‍💻 Thais Marques Souza
 
-🎯 Profissional de Marketing Digital | Social Media | Conteúdo & Branding
+🎯 Marketing Digital | Social Media | Conteúdo e Branding | Análise de Métricas
 
-Sou formada em Marketing com MBA em Gestão Comercial e Marketing Digital, com foco em estratégias digitais, produção de conteúdo e análise de métricas.
+Sou formada em Marketing com MBA em Gestão Comercial e Marketing Digital, com foco em estratégias digitais, produção de conteúdo e análise de métricas e desempenho.
 
 💡 Tenho experiência em:
 - Marketing digital e redes sociais
