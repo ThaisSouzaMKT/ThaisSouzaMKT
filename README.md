@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👩‍💻 Thais Marques Souza
 
-<!--
-**ThaisSouzaMKT/ThaisSouzaMKT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Profissional de Marketing Digital | Social Media | Conteúdo & Branding
 
-Here are some ideas to get you started:
+Sou formada em Marketing com MBA em Gestão Comercial e Marketing Digital, com foco em estratégias digitais, produção de conteúdo e análise de métricas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Tenho experiência em:
+- Marketing digital e redes sociais
+- Produção de conteúdo
+- Branding e posicionamento de marca
+- Análise de métricas e desempenho
+
+🚀 Atualmente desenvolvo projetos práticos aplicando estratégias de marketing digital em negócios reais.
+
+---
+
+## 📂 Projetos
+
+🔗 [Análise de Instagram - Loja de Produtos Artesanais](https://github.com/ThaisSouzaMKT/analise-instagram-marca-artesanal)
+
+---
+
+## 📫 Contato
+
+📍 São Paulo - SP  
+📧 thaismarques.souza1@gmail.com  
+🔗 LinkedIn: (https://www.linkedin.com/in/thais-marques-souza-3380b0189/)
